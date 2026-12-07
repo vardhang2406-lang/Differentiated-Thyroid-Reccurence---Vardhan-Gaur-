@@ -1,5 +1,5 @@
 # Differentiated-Thyroid-Reccurence---Vardhan-Gaur-
 Differentiated thyroid cancer is a medical condition that affects a large number of people worldwide, with the Global Burden of Disease Data indicating that approximately 2 million individuals are victims of this disease. In this paper, I utilise a unique machine learning approach to investigate the role of Tumor designation and Lymph Node Status of a Patient in determining the recurrence of the cancer in previously diagnosed patients. The investigation analysis goes beyond the isolation of the Risk Category as a determinant of the probability of recurrence, implementing structured data analysis, ensemble learning, and hyperparameter tuning to capture the effect of such features on recurrence. My results indicate improved prediction accuracy but lower recall with consideration of these factors, a viable conclusion that serves as an aid to potential bio-medical applications that seek to ameliorate patient analysis. Additionally, I evaluate the extent to which such factors add predictive value, arguing that inherent significance varies within risk categories. 
 
-The main code file is titled IMLO_PROJECT FINAL.zip and it is a zip file 
-I have also added the extracted Notebook File as well 
+The ZIP file for the code has been provided and is Titled "Vardhan Gaur - FINAL IMLO_Project" 
+I have extracted the Notebook as well and added it to the REPO as well. This is the file with all code for the project. 
